@@ -1,3 +1,42 @@
+# Dependencies
 node_modules/
-обьяснения/
+
+# Build output
 dist/
+dist-ssr/
+
+# Vite cache
+.vite/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Test / tooling artifacts
+.playwright-mcp/
+playwright-report/
+test-results/
+coverage/
+
+# Internal notes, not part of the portfolio repo
+обьяснения/
