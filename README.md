@@ -213,6 +213,8 @@ src/
 
 **Live demo:** [tempo-tracker-dashboard.vercel.app](https://tempo-tracker-dashboard.vercel.app)
 
+Production-деплой обновляется автоматически при каждом пуше в `main` через Vercel.
+
 Нужен Node.js 18+.
 
 ```bash
