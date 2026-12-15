@@ -17,6 +17,10 @@ import {
 import type { CurrencyMeta } from './format';
 
 const ru = {
+  'app.title': 'Tempo — личные финансы',
+  'app.description':
+    'Tempo — спокойная панель контроля личных расходов, бюджета и подписок.',
+  'brand.tagline': 'личные финансы',
   'common.less': 'меньше',
   'common.more': 'больше',
   'common.reset': 'Сбросить',
@@ -130,8 +134,8 @@ const ru = {
   'kpi.remaining': 'Остаток бюджета',
   'kpi.subscriptions': 'Обязательные подписки',
   'kpi.perMonth': '/ мес',
-  'kpi.noComparisonBadge': '3 месяца',
-  'kpi.noComparisonText': 'расходы по выбранному счёту',
+  'kpi.noComparisonBadge': 'нет данных',
+  'kpi.noComparisonText': 'недостаточно истории для сравнения',
   'kpi.used': 'Использовано {percent}',
   'kpi.budgetExceeded': 'бюджет превышен',
   'kpi.remainingPercent': '{percent} осталось',
@@ -288,6 +292,10 @@ export type TranslationKey = keyof typeof ru;
 type TranslationMap = Record<TranslationKey, string>;
 
 const en: TranslationMap = {
+  'app.title': 'Tempo — personal finance',
+  'app.description':
+    'Tempo — a calm dashboard for personal spending, budgets, and subscriptions.',
+  'brand.tagline': 'personal finance',
   'common.less': 'less',
   'common.more': 'more',
   'common.reset': 'Reset',
@@ -401,8 +409,8 @@ const en: TranslationMap = {
   'kpi.remaining': 'Budget remaining',
   'kpi.subscriptions': 'Recurring subscriptions',
   'kpi.perMonth': '/ mo',
-  'kpi.noComparisonBadge': '3 months',
-  'kpi.noComparisonText': 'spending for the selected account',
+  'kpi.noComparisonBadge': 'no data',
+  'kpi.noComparisonText': 'not enough history to compare',
   'kpi.used': 'Used {percent}',
   'kpi.budgetExceeded': 'budget exceeded',
   'kpi.remainingPercent': '{percent} left',
@@ -556,6 +564,10 @@ const en: TranslationMap = {
 };
 
 const ua: TranslationMap = {
+  'app.title': 'Tempo — особисті фінанси',
+  'app.description':
+    'Tempo — спокійна панель контролю особистих витрат, бюджету та підписок.',
+  'brand.tagline': 'особисті фінанси',
   'common.less': 'менше',
   'common.more': 'більше',
   'common.reset': 'Скинути',
@@ -669,8 +681,8 @@ const ua: TranslationMap = {
   'kpi.remaining': 'Залишок бюджету',
   'kpi.subscriptions': 'Обов’язкові підписки',
   'kpi.perMonth': '/ міс',
-  'kpi.noComparisonBadge': '3 місяці',
-  'kpi.noComparisonText': 'витрати за вибраним рахунком',
+  'kpi.noComparisonBadge': 'немає даних',
+  'kpi.noComparisonText': 'недостатньо історії для порівняння',
   'kpi.used': 'Використано {percent}',
   'kpi.budgetExceeded': 'бюджет перевищено',
   'kpi.remainingPercent': '{percent} залишилось',
@@ -938,10 +950,16 @@ export function PreferencesProvider({
 
   useEffect(() => {
     const root = document.documentElement;
-    root.classList.toggle('dark', theme === 'dark');
+    const isDark = theme === 'dark';
+    root.classList.toggle('dark', isDark);
     root.style.colorScheme = theme;
     root.lang = language === 'ua' ? 'uk' : language;
-  }, [theme, language]);
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute('content', isDark ? '#09090B' : '#F8FAFC');
+    document.title = t('app.title');
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) metaDescription.setAttribute('content', t('app.description'));
+  }, [theme, language, t]);
 
   const value = useMemo<PreferencesContextValue>(
     () => ({

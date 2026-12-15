@@ -24,7 +24,7 @@ export function LogoMark({ className = '' }: { className?: string }) {
 }
 
 export function Wordmark() {
-  const { language } = usePreferences();
+  const { t } = usePreferences();
 
   return (
     <div className="flex items-center gap-2.5">
@@ -34,11 +34,7 @@ export function Wordmark() {
           tempo<span className="text-indigo-500 dark:text-indigo-400">.</span>
         </span>
         <span className="mt-1 hidden text-[9.5px] font-semibold leading-none tracking-[0.08em] text-slate-400 dark:text-slate-500 sm:block">
-          {language === 'en'
-            ? 'personal finance'
-            : language === 'ua'
-              ? 'особисті фінанси'
-              : 'личные финансы'}
+          {t('brand.tagline')}
         </span>
       </div>
     </div>
