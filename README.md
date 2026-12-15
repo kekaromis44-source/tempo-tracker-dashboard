@@ -10,6 +10,11 @@
 </p>
 
 <p>
+  <strong>Live demo:</strong> <a href="https://tempo-tracker-dashboard.vercel.app">tempo-tracker-dashboard.vercel.app</a>
+</p>
+
+<p>
+  <a href="https://tempo-tracker-dashboard.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Visit-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo"></a>
   <a href="https://react.dev"><img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=0B1220" alt="React 18"></a>
   <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5.7"></a>
   <a href="https://vite.dev"><img src="https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 6"></a>
@@ -19,6 +24,7 @@
 </p>
 
 <p>
+  <a href="https://tempo-tracker-dashboard.vercel.app">Демо</a> ·
   <a href="#возможности">Возможности</a> ·
   <a href="#скриншоты">Скриншоты</a> ·
   <a href="#как-это-работает">Как это работает</a> ·
@@ -204,6 +210,8 @@ src/
 ```
 
 ## Запуск
+
+**Live demo:** [tempo-tracker-dashboard.vercel.app](https://tempo-tracker-dashboard.vercel.app)
 
 Нужен Node.js 18+.
 

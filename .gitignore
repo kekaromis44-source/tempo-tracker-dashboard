@@ -8,6 +8,9 @@ dist-ssr/
 # Vite cache
 .vite/
 
+# Vercel project link
+.vercel/
+
 # TypeScript build info
 *.tsbuildinfo
 
