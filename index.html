@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F8FAFC" />
+    <meta
+      name="description"
+      content="Tempo — спокойная панель контроля личных расходов, бюджета и подписок."
+    />
+    <title>Tempo — личные финансы</title>
+    <script>
+      (function () {
+        try {
+          var raw = window.localStorage.getItem('tempo.state.v1');
+          if (!raw) return;
+          var state = JSON.parse(raw);
+          if (state && state.theme === 'dark') {
+            document.documentElement.classList.add('dark');
+            document.documentElement.style.colorScheme = 'dark';
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', '#09090B');
+          }
+        } catch (error) {
+          /* Ignore unavailable or malformed storage. */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
