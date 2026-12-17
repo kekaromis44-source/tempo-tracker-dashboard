@@ -3,6 +3,11 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "homepage": "https://www.tempo-tracker.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kekaromis44-source/tempo-tracker-dashboard.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

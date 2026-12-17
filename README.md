@@ -10,11 +10,11 @@
 </p>
 
 <p>
-  <strong>Live demo:</strong> <a href="https://tempo-tracker-dashboard.vercel.app">tempo-tracker-dashboard.vercel.app</a>
+  <strong>Live demo:</strong> <a href="https://www.tempo-tracker.xyz">www.tempo-tracker.xyz</a>
 </p>
 
 <p>
-  <a href="https://tempo-tracker-dashboard.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Visit-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo"></a>
+  <a href="https://www.tempo-tracker.xyz"><img src="https://img.shields.io/badge/Live%20Demo-tempo--tracker.xyz-4F46E5?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo"></a>
   <a href="https://react.dev"><img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=0B1220" alt="React 18"></a>
   <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5.7"></a>
   <a href="https://vite.dev"><img src="https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 6"></a>
@@ -24,7 +24,7 @@
 </p>
 
 <p>
-  <a href="https://tempo-tracker-dashboard.vercel.app">Демо</a> ·
+  <a href="https://www.tempo-tracker.xyz">Демо</a> ·
   <a href="#возможности">Возможности</a> ·
   <a href="#скриншоты">Скриншоты</a> ·
   <a href="#как-это-работает">Как это работает</a> ·
@@ -211,10 +211,6 @@ src/
 
 ## Запуск
 
-**Live demo:** [tempo-tracker-dashboard.vercel.app](https://tempo-tracker-dashboard.vercel.app)
-
-Production-деплой обновляется автоматически при каждом пуше в `main` через Vercel.
-
 Нужен Node.js 18+.
 
 ```bash
@@ -234,6 +230,17 @@ npm run preview   # локальный просмотр production-сборки
 | `npm run dev` | Запускает Vite с hot reload |
 | `npm run build` | Проверяет типы (`tsc -b`) и собирает проект |
 | `npm run preview` | Поднимает preview собранного `dist/` |
+
+## Деплой
+
+Сайт развёрнут на Vercel и доступен на собственном домене:
+
+**https://www.tempo-tracker.xyz**
+
+- Production-ветка — `main`: каждый пуш автоматически запускает новую сборку и деплой.
+- Apex-домен `tempo-tracker.xyz` редиректит на `www` (HTTP 308).
+- HTTPS и обновление сертификата — автоматически на стороне Vercel.
+- Сборка: `npm run build`, каталог публикации: `dist`.
 
 ## Приватность
 
